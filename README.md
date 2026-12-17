@@ -7,7 +7,7 @@ Keep your documentation in sync with your code. AutoDoc diffs your staged change
 ## Install
 
 ```bash
-npm install -g autodoc-cli
+npm install -g @mascaro101/autodoc-cli
 ```
 
 Requires Node 18+.
